@@ -1,0 +1,42 @@
+# ===== PivoPhone config =====
+
+# Simbol uang
+currency-symbol: "$"
+
+# HP yang otomatis dikasih ke pemain yang baru pertama kali join.
+# Isi "" (kosong) kalau tidak mau ngasih HP otomatis.
+starter-phone: pivo
+
+# Berapa detik mode ketik (pesan / transfer) aktif sebelum otomatis berhenti
+prompt-timeout-seconds: 60
+
+bank:
+  starting-balance: 0
+
+# Gaji otomatis
+salary:
+  enabled: true
+  amount: 1000
+  interval-minutes: 60
+  # Pemain yang tidak gerak lebih dari X menit dianggap AFK dan tidak dapat gaji. 0 = matikan cek AFK
+  afk-timeout-minutes: 5
+  # true = hanya pemain yang punya HP yang dapat gaji
+  require-phone: false
+
+# Tipe HP. Tambah tipe baru dengan menyalin salah satu blok di bawah.
+# delay-ticks    : jeda buka HP (20 ticks = 1 detik). Bikin HP murah terasa lemot.
+# click-delay-ms : klik yang terlalu cepat diabaikan. Bikin HP murah terasa ngelag.
+# apps           : aplikasi yang ada (calc, chat, bank, camera)
+tiers:
+  pivo:
+    name: "Pivo"
+    material: PAPER
+    delay-ticks: 20
+    click-delay-ms: 400
+    apps: [calc, chat, bank, camera]
+  ipon:
+    name: "iPon"
+    material: PAPER
+    delay-ticks: 0
+    click-delay-ms: 0
+    apps: [calc, chat, bank, camera]

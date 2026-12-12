@@ -1,0 +1,14 @@
+name: PivoPhone
+version: '0.1.0'
+main: id.pivo.phone.PivoPhone
+api-version: '26.1'
+description: HP in-game untuk server RP (kalkulator, pesan, bank, gaji)
+commands:
+  hp:
+    description: Buka HP atau perintah admin HP
+    aliases: [phone]
+    usage: /hp
+permissions:
+  pivo.admin:
+    description: Perintah admin HP
+    default: op
